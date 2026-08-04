@@ -1,10 +1,10 @@
 # 👋 Hi there,
 
-## My name is Carlos Gomes. I'm a Frontend Web/mobile developer and QA Tester Analyst living in Caba, Buenos Aires. Currently, I'm looking for new opportunities in the IT industry where I can develop my skills and make a career.
+## My name is Carlos Gomes. I'm a Frontend Web/mobile developer and AI Engineer in training living in Caba, Buenos Aires. Currently, I'm looking for new opportunities in the IT industry where I can develop my skills and make a career.
 
 - 🔭 I’m currently working on mastering ReactJs and all its frameworks (Gatsby, Next.js). You will see some projects (most of them clones of famous tech brands) made with React and Firebase, as well as Next.js and the MERN stack, and some React Native projects.
 
-- 🌱 I’m currently learning Angular, Vue.js, Cloud computing (AWS, GCP), and starting to explore web 3.0.
+- 🌱 I'm currently learning Angular, Vue.js, Cloud computing (AWS, GCP), and focusing on AI Engineering.
 
 - 📫 How to reach me: If you are looking for candidates or maybe collaboration on any project, you can find me on Linkedin: https://www.linkedin.com/in/carlosgomesvallejo
 
